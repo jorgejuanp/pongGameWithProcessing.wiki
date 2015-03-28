@@ -1,8 +1,10 @@
-Develop a program with a circle bouncing against all the walls on the screen. The basic structure is as follows:
+Develop a program with a circle bouncing against all the walls on the screen. 
 
-**Setup:**
+## The basic structure is as follows:
+
+####Setup:
 ..*initialize Ball object
-**Draw:**
+####Draw:
 ..*Erase background
 ..*Set Ball to initial position
 ..*Move Ball
