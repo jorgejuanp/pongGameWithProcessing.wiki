@@ -1,4 +1,3 @@
-# PART I
 Develop a program with a circle bouncing against all the walls on the screen. The basic structure is as follows:
 
 **Setup:**
