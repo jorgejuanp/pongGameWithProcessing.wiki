@@ -24,11 +24,11 @@ If the ball gets away through one side, the player that scored, gets 1 point;
 the player that failed has to kick-off again.
 
 ### 2. Parts 
-#### PART I
+#### Part I
 Develop a program with a circle bouncing against all the walls on the screen.
 
-#### PART II
+#### Part II
 Make a rectangle whose Y position is controled by the user with the keyboard arrows; make another rectangle whose Y position is controled by the user with the keyboard (other keys).
 
-#### PART III
+#### Part III
 Write a programm that tests if a rectangle and the ball intersect. This will be used to check if the ball hit the rectangle and has to rebound.
